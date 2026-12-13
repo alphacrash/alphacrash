@@ -8,7 +8,7 @@ export default function Page() {
         alphacrash
       </h1>
       <p className="mb-8">
-        {`a blog`}
+        {`by SUD`}
       </p>
       <div className="my-8">
         <BlogPosts />
